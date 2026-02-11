@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapil Kor - Full-Stack Web Developer</title>
+
+    <style>
+        :root {
+            --bg-color: #000000;
+            --text-color: #f0f0f0;
+            --primary-color: #0070f3;
+            --link-color: var(--primary-color);
+            --border-color: #1a1a1a;
+            --font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-family);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+        }
+
+        h1, h2, h3 {
+            margin: 0.5rem 0;
+            font-weight: 800;
+            letter-spacing: -0.05em;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #4a91ff;
+        }
+
+        section {
+            padding: 5rem 1.5rem;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background-color: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        nav {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-color);
+        }
+
+        .nav-links a {
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+            color: #888;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-color);
+        }
+
+        .hero-section {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-section h2 {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            color: #ccc;
+        }
+
+        .tagline {
+            font-size: 1.25rem;
+            max-width: 48rem;
+            margin-top: 2rem;
+            color: #999;
+        }
+
+        .changing-text {
+            color: var(--primary-color);
+            display: inline-block;
+            min-width: 350px;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            margin-bottom: 2rem;
+            text-align: left;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: #0d0d0d;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-0.25rem);
+            box-shadow: 0 10px 25px rgba(0, 112, 243, 0.2);
+            border-color: var(--primary-color);
+        }
+
+        .project-card h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .project-card p {
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+
+        .tech-stack {
+            font-size: 0.85rem;
+            color: #999;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+
+        .project-links a {
+            margin-right: 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .contact-section {
+            text-align: center;
+        }
+
+        .social-links a {
+            margin: 0 1rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.875rem;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#home" class="logo">Kapil Kor</a>
+        <div class="nav-links">
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero-section">
+    <h2>
+        I'm <span id="trailing-text" class="changing-text">a Full-Stack Developer</span>
+    </h2>
+
+    <p class="tagline">
+        Electronics and Telecommunication Engineering student specializing in 
+        React.js, Next.js, and Node.js. Building scalable and secure full-stack applications.
+    </p>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <h3>Perpage (Freelancing Marketplace)</h3>
+            <p>Role-based freelancing platform with secure AWS S3 file uploads.</p>
+            <p class="tech-stack">Stack: Express.js, MongoDB, AWS S3</p>
+            <div class="project-links">
+                <a href="https://perpage.onrender.com" target="_blank">View Live →</a>
+                <a href="https://github.com/kapilkor/perpage" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>Zerodha Project (Stock Trading Platform Clone)</h3>
+            <p>Stock trading platform clone with holdings, orders, and live market data APIs.</p>
+            <p class="tech-stack">Stack: Node.js, Express.js, MongoDB, React</p>
+            <div class="project-links">
+                <a href="https://github.com/kapilkor/Zerodha_Project" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>Blogify (Modern Blogging Platform)</h3>
+            <p>Blog platform with JWT authentication, comments, profiles, and image uploads.</p>
+            <p class="tech-stack">Stack: Node.js, Express.js, MongoDB, EJS, JWT</p>
+            <div class="project-links">
+                <a href="https://github.com/kapilkor/Blogify" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <h2 class="section-title" style="border: none;">Let's Connect.</h2>
+    <p class="tagline" style="margin-top: 0;">
+        Open to full-stack development opportunities and continuously improving problem-solving skills.
+    </p>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/kapilkor/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/kapilkor" target="_blank">GitHub</a>
+        <a href="https://leetcode.com/kapilkor/" target="_blank">LeetCode</a>
+        <a href="mailto:kapilkor@gmail.com">Email</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 Kapil Kor. Built with simplicity and speed.</p>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const textElement = document.getElementById('trailing-text');
+        const words = [
+            "a Full-Stack Developer",
+            "Solving Problems",
+            "Building Scalable Apps",
+            "Kapil Kor"
+        ];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeEffect() {
+            const currentWord = words[wordIndex];
+            textElement.textContent = currentWord.substring(0, charIndex);
+
+            if (!isDeleting && charIndex < currentWord.length) {
+                charIndex++;
+                setTimeout(typeEffect, 100);
+            } else if (isDeleting && charIndex > 0) {
+                charIndex--;
+                setTimeout(typeEffect, 50);
+            } else {
+                isDeleting = !isDeleting;
+                if (!isDeleting) wordIndex = (wordIndex + 1) % words.length;
+                setTimeout(typeEffect, 1200);
+            }
+        }
+
+        typeEffect();
+    });
+</script>
+
+</body>
+</html>
